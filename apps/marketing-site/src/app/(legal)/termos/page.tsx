@@ -12,14 +12,12 @@ export default function TermsPage() {
     <article className="prose">
       <p className="eyebrow">Informações legais</p>
       <h1>Termos de uso</h1>
-      <p className="small muted">
-        Versão para revisão de 22 de setembro de 2026.
-      </p>
+      <p className="small muted">Em vigor desde 15 de dezembro de 2026.</p>
       <p>
-        Estes termos descrevem as condições propostas para o site postora.com.br
-        e o aplicativo web app.postora.com.br. O tratamento de dados está
-        descrito na <Link href="/privacidade">Política de privacidade</Link>.
-        Esta versão é uma minuta e ainda não constitui um contrato em vigor.
+        Estes termos regem o uso do site postora.com.br e do aplicativo web
+        app.postora.com.br. O tratamento de dados está descrito na{' '}
+        <Link href="/privacidade">Política de privacidade</Link>. Ao criar uma
+        conta ou usar o serviço, você concorda com estes termos.
       </p>
 
       <h2>1. Identificação e contratação</h2>
@@ -30,15 +28,11 @@ export default function TermsPage() {
         do Postiz parte do contrato com o Postora.
       </p>
       <p>
-        O serviço é operado por Hygge Solutions, CNPJ 63.340.076/0001-86.
+        O serviço é operado por HYGGE SOLUTIONS LTDA, CNPJ 63.340.076/0001-86,
+        com endereço na Rua Demétrio Ribeiro, 106, Florianópolis, SC, Brasil.
         Solicitações de atendimento, cancelamento, privacidade e reclamações
         podem ser enviadas para{' '}
         <a href="mailto:suporte@postora.com.br">suporte@postora.com.br</a>.
-      </p>
-      <p className="panel small">
-        Pendente de confirmação: endereço comercial e data de vigência. A
-        apresentação e o aceite destes termos no cadastro e na contratação ainda
-        precisam ser integrados ao aplicativo.
       </p>
 
       <h2>2. Conta e organização</h2>
@@ -49,10 +43,11 @@ export default function TermsPage() {
         clientes precisa ter autorização para administrá-las e publicar em seu
         nome.
       </p>
-      <p className="panel small">
-        Pendente de confirmação: idade mínima de contratação e fluxo de
-        encerramento de conta. Relate suspeitas de acesso indevido ao e-mail de
-        atendimento.
+      <p>
+        É preciso ter pelo menos 18 anos para criar uma conta e contratar o
+        serviço. Relate suspeitas de acesso indevido pelo e-mail de atendimento.
+        Para encerrar a conta, peça a exclusão conforme a{' '}
+        <Link href="/privacidade#exclusao">Política de privacidade</Link>.
       </p>
 
       <h2>3. Publicações e canais</h2>
@@ -85,10 +80,12 @@ export default function TermsPage() {
         condições de renovação antes da confirmação. Alterações comerciais devem
         respeitar a oferta contratada e os direitos previstos em lei.
       </p>
-      <p className="panel small">
-        Pendente de confirmação: exigência de cartão no teste, cobrança ao final
-        do período gratuito, tributos e procedimento de comunicação de mudanças
-        de preço.
+      <p>
+        O teste gratuito não exige cartão de crédito e não gera cobrança
+        automática ao terminar. A cobrança começa apenas quando você escolhe um
+        plano. Os preços exibidos incluem os tributos aplicáveis. Mudanças de
+        preço são comunicadas por e-mail com pelo menos 30 dias de antecedência
+        e valem a partir da renovação seguinte.
       </p>
 
       <h2>5. Cancelamento e reembolso</h2>
@@ -100,9 +97,11 @@ export default function TermsPage() {
         termos da lei. O teste gratuito não substitui esse direito.
       </p>
       <p>
-        Estes termos não afastam direitos legais por falha na prestação do
-        serviço, cobrança indevida ou descumprimento da oferta. Não há nesta
-        minuta uma regra geral de pagamentos não reembolsáveis.
+        Fora desse prazo, o cancelamento interrompe a renovação, e o acesso
+        continua até o fim do período já pago, mensal ou anual. Não há reembolso
+        proporcional do período restante, exceto nos casos previstos em lei,
+        como falha na prestação do serviço, cobrança indevida ou descumprimento
+        da oferta.
       </p>
       <p>
         Para pedir cancelamento ou exercer o direito de arrependimento, entre em
@@ -111,13 +110,6 @@ export default function TermsPage() {
         aplicativo também oferece o gerenciamento da assinatura na área de
         cobrança. O cancelamento da assinatura não equivale à exclusão dos dados
         pessoais nem remove publicações feitas nas redes.
-      </p>
-      <p className="panel small">
-        Pendente de confirmação: momento de encerramento do acesso em cada fluxo
-        de cancelamento, tratamento do saldo anual e política de reembolsos fora
-        das hipóteses legais. O código possui fluxos de cancelamento imediato e
-        ao fim do período, que precisam ser validados na jornada oferecida ao
-        cliente.
       </p>
 
       <h2>6. Conteúdo e uso permitido</h2>
@@ -150,8 +142,8 @@ export default function TermsPage() {
       <p>
         Resultados de IA podem conter erros e exigem revisão de fatos, direitos
         de uso e adequação ao público. Consulte as regras do provedor utilizado.
-        Recursos de geração de mídia estão sujeitos à disponibilidade e aos
-        créditos do plano.
+        Recursos de geração de mídia, quando oferecidos, estão sujeitos à
+        disponibilidade e aos créditos do plano.
       </p>
 
       <h2>8. Serviços de terceiros</h2>
@@ -180,9 +172,13 @@ export default function TermsPage() {
         legais e o direito de contestação. A interrupção de um agendamento no
         Postora não apaga conteúdo já publicado em outra plataforma.
       </p>
-      <p className="panel small">
-        Pendente de confirmação: procedimento de aviso e contestação,
-        encerramento, exportação e destino dos dados após o término do serviço.
+      <p>
+        Antes de restringir ou encerrar uma conta, avisamos por e-mail com o
+        motivo e um prazo de 10 dias para resposta, exceto quando houver risco
+        imediato à segurança ou obrigação legal. Após o encerramento, você pode
+        pedir uma cópia dos seus dados em até 15 dias. Depois desse prazo, os
+        dados são excluídos em até 30 dias, exceto os registros que a lei obriga
+        a guardar.
       </p>
 
       <h2>10. Legislação, responsabilidade e alterações</h2>
@@ -195,10 +191,11 @@ export default function TermsPage() {
       </p>
       <p>
         A responsabilidade de cada parte será apurada conforme a legislação
-        aplicável. Esta minuta não fixa um teto de indenização nem exclui a
-        responsabilidade por falhas atribuíveis ao Postora. A versão final
-        deverá indicar sua vigência e como alterações relevantes serão
-        comunicadas aos usuários.
+        aplicável. Estes termos não fixam um teto de indenização nem excluem a
+        responsabilidade por falhas atribuíveis ao Postora. Alterações
+        relevantes serão comunicadas por e-mail ou no aplicativo com pelo menos
+        30 dias de antecedência, e a data de vigência desta página será
+        atualizada.
       </p>
     </article>
   );
